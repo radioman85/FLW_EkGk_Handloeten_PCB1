@@ -5,7 +5,7 @@
 	(uuid "b499ec30-e1a7-41a9-b1f4-44d9cc647094")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Device:R"
+		(symbol "Niks_R:R"
 			(pin_numbers
 				(hide yes)
 			)
@@ -27,7 +27,7 @@
 					)
 				)
 			)
-			(property "Value" "R"
+			(property "Value" "10k"
 				(at 0 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -37,7 +37,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Niks_General:R_C_0603_1608Metric"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -59,7 +59,7 @@
 					)
 				)
 			)
-			(property "Description" "Resistor"
+			(property "Description" "Generic chip resistor. Aisler Smart Match format: \"<value> <size> <tolerance> <power>\" e.g. \"10k 0603 1% 100mW\"; set MPN to an exact part number once a specific part is chosen."
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -70,7 +70,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "R res resistor"
+			(property "ki_keywords" "R res resistor generic"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -81,7 +81,40 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "R_*"
+			(property "ki_fp_filters" "R_C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "1%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Power" "100mW"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "10k 0603 1% 100mW"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1076,7 +1109,7 @@
 		(uuid "aff63c44-3f8b-4469-96db-d03007047af9")
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 165.1 120.65 0)
 		(unit 1)
 		(body_style 1)
@@ -1109,7 +1142,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Niks_General:R_C_0805_2012Metric"
 			(at 163.322 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -1158,7 +1191,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 106.68 111.76 0)
 		(unit 1)
 		(body_style 1)
@@ -1191,7 +1224,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
 			(at 104.902 111.76 90)
 			(hide yes)
 			(show_name no)
@@ -1240,7 +1273,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 121.92 111.76 0)
 		(unit 1)
 		(body_style 1)
@@ -1273,7 +1306,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
 			(at 120.142 111.76 90)
 			(hide yes)
 			(show_name no)
@@ -1322,7 +1355,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 111.76 111.76 0)
 		(unit 1)
 		(body_style 1)
@@ -1355,7 +1388,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
 			(at 109.982 111.76 90)
 			(hide yes)
 			(show_name no)
@@ -1404,7 +1437,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 127 86.36 0)
 		(unit 1)
 		(body_style 1)
@@ -1437,7 +1470,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Niks_General:R_C_0805_2012Metric"
 			(at 125.222 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -1486,7 +1519,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 101.6 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -1519,7 +1552,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
 			(at 99.822 74.93 90)
 			(hide yes)
 			(show_name no)
@@ -1568,7 +1601,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 160.02 109.22 0)
 		(unit 1)
 		(body_style 1)
@@ -1601,7 +1634,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
 			(at 158.242 109.22 90)
 			(hide yes)
 			(show_name no)
@@ -1650,7 +1683,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 111.76 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -1683,7 +1716,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
 			(at 109.982 74.93 90)
 			(hide yes)
 			(show_name no)
@@ -1732,7 +1765,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 132.08 86.36 0)
 		(unit 1)
 		(body_style 1)
@@ -1765,7 +1798,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Niks_General:R_C_0805_2012Metric"
 			(at 130.302 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -1814,7 +1847,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 137.16 86.36 0)
 		(unit 1)
 		(body_style 1)
@@ -1847,7 +1880,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Niks_General:R_C_0805_2012Metric"
 			(at 135.382 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -1896,7 +1929,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 101.6 111.76 0)
 		(unit 1)
 		(body_style 1)
@@ -1929,7 +1962,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
 			(at 99.822 111.76 90)
 			(hide yes)
 			(show_name no)
@@ -1978,7 +2011,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 121.92 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -2011,7 +2044,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
 			(at 120.142 74.93 90)
 			(hide yes)
 			(show_name no)
@@ -2060,7 +2093,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 142.24 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -2093,7 +2126,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
 			(at 140.462 74.93 90)
 			(hide yes)
 			(show_name no)
@@ -2142,7 +2175,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 106.68 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -2175,7 +2208,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
 			(at 104.902 74.93 90)
 			(hide yes)
 			(show_name no)
@@ -2224,7 +2257,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 96.52 111.76 0)
 		(unit 1)
 		(body_style 1)
@@ -2257,7 +2290,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
 			(at 94.742 111.76 90)
 			(hide yes)
 			(show_name no)
@@ -2306,7 +2339,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 165.1 109.22 0)
 		(unit 1)
 		(body_style 1)
@@ -2339,7 +2372,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
 			(at 163.322 109.22 90)
 			(hide yes)
 			(show_name no)
@@ -2388,7 +2421,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 127 123.19 0)
 		(unit 1)
 		(body_style 1)
@@ -2421,7 +2454,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Niks_General:R_C_0805_2012Metric"
 			(at 125.222 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -2470,7 +2503,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 132.08 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -2503,7 +2536,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
 			(at 130.302 74.93 90)
 			(hide yes)
 			(show_name no)
@@ -2552,7 +2585,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 106.68 86.36 0)
 		(unit 1)
 		(body_style 1)
@@ -2585,7 +2618,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Niks_General:R_C_0805_2012Metric"
 			(at 104.902 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -2634,7 +2667,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 116.84 86.36 0)
 		(unit 1)
 		(body_style 1)
@@ -2667,7 +2700,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Niks_General:R_C_0805_2012Metric"
 			(at 115.062 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -2716,7 +2749,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 121.92 123.19 0)
 		(unit 1)
 		(body_style 1)
@@ -2749,7 +2782,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Niks_General:R_C_0805_2012Metric"
 			(at 120.142 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -2798,7 +2831,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 111.76 123.19 0)
 		(unit 1)
 		(body_style 1)
@@ -2831,7 +2864,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Niks_General:R_C_0805_2012Metric"
 			(at 109.982 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -2880,7 +2913,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 116.84 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -2913,7 +2946,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
 			(at 115.062 74.93 90)
 			(hide yes)
 			(show_name no)
@@ -2962,7 +2995,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 160.02 120.65 0)
 		(unit 1)
 		(body_style 1)
@@ -2995,7 +3028,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Niks_General:R_C_0805_2012Metric"
 			(at 158.242 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -3044,7 +3077,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 96.52 86.36 0)
 		(unit 1)
 		(body_style 1)
@@ -3077,7 +3110,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Niks_General:R_C_0805_2012Metric"
 			(at 94.742 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -3126,7 +3159,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 111.76 86.36 0)
 		(unit 1)
 		(body_style 1)
@@ -3159,7 +3192,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Niks_General:R_C_0805_2012Metric"
 			(at 109.982 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -3208,7 +3241,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 121.92 86.36 0)
 		(unit 1)
 		(body_style 1)
@@ -3241,7 +3274,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Niks_General:R_C_0805_2012Metric"
 			(at 120.142 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -3290,7 +3323,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 96.52 123.19 0)
 		(unit 1)
 		(body_style 1)
@@ -3323,7 +3356,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Niks_General:R_C_0805_2012Metric"
 			(at 94.742 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -3372,7 +3405,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 101.6 123.19 0)
 		(unit 1)
 		(body_style 1)
@@ -3405,7 +3438,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Niks_General:R_C_0805_2012Metric"
 			(at 99.822 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -3454,7 +3487,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 137.16 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -3487,7 +3520,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
 			(at 135.382 74.93 90)
 			(hide yes)
 			(show_name no)
@@ -3536,7 +3569,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 127 111.76 0)
 		(unit 1)
 		(body_style 1)
@@ -3569,7 +3602,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
 			(at 125.222 111.76 90)
 			(hide yes)
 			(show_name no)
@@ -3618,7 +3651,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 127 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -3651,7 +3684,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
 			(at 125.222 74.93 90)
 			(hide yes)
 			(show_name no)
@@ -3700,7 +3733,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 142.24 86.36 0)
 		(unit 1)
 		(body_style 1)
@@ -3733,7 +3766,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Niks_General:R_C_0805_2012Metric"
 			(at 140.462 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -3782,7 +3815,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 116.84 123.19 0)
 		(unit 1)
 		(body_style 1)
@@ -3815,7 +3848,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Niks_General:R_C_0805_2012Metric"
 			(at 115.062 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -3864,7 +3897,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 101.6 86.36 0)
 		(unit 1)
 		(body_style 1)
@@ -3897,7 +3930,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Niks_General:R_C_0805_2012Metric"
 			(at 99.822 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -3946,7 +3979,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 116.84 111.76 0)
 		(unit 1)
 		(body_style 1)
@@ -3979,7 +4012,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
 			(at 115.062 111.76 90)
 			(hide yes)
 			(show_name no)
@@ -4028,7 +4061,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 106.68 123.19 0)
 		(unit 1)
 		(body_style 1)
@@ -4061,7 +4094,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Niks_General:R_C_0805_2012Metric"
 			(at 104.902 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -4110,7 +4143,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "Niks_R:R")
 		(at 96.52 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -4143,7 +4176,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
 			(at 94.742 74.93 90)
 			(hide yes)
 			(show_name no)

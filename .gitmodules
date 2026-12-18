@@ -1,0 +1,3 @@
+[submodule "NiksKiCadLibrary"]
+	path = NiksKiCadLibrary
+	url = git@github.com:radioman85/NiksKiCadLibrary.git

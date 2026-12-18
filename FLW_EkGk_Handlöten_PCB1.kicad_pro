@@ -726,7 +726,7 @@
         "uuid": "db211800-561f-4a5f-a2c7-7ea3433d307f"
       }
     ],
-    "used_designators": "C67,R79,#PWR70,#PWR75,Q73",
+    "used_designators": "SW61,SW65,C67,R68-73,R79-80,#PWR70,#PWR75,U60,Q73",
     "variants": []
   },
   "sheets": [
