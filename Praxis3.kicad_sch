@@ -11836,7 +11836,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SN74LVC1G17DBVRG4"
+		(property "Value" "74LVC1G17W5-7"
 			(at 142.24 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11858,7 +11858,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf"
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/74LVC1G17.pdf"
 			(at 149.86 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -11880,7 +11880,7 @@
 				)
 			)
 		)
-		(property "MPN" "SN74LVC1G17DBVRG4"
+		(property "MPN" "74LVC1G17W5-7"
 			(at 149.86 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -11891,7 +11891,7 @@
 				)
 			)
 		)
-		(property "MFG" "Texas Instruments"
+		(property "MFG" "Diodes Incorporated"
 			(at 149.86 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -11902,7 +11902,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "296-37652-1-ND"
+		(property "DigiKey" "74LVC1G17W5-7CT-ND"
 			(at 149.86 48.26 0)
 			(hide yes)
 			(show_name no)
