@@ -31342,7 +31342,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "HCF4094"
+	(gr_text "HCT4094"
 		(at 125.5 103.5 0)
 		(layer "F.SilkS")
 		(uuid "5ba10feb-c8a6-4266-ab1d-b021a9d1bc40")
@@ -31352,7 +31352,7 @@
 			)
 		)
 	)
-	(gr_text "HCF4094"
+	(gr_text "HCT4094"
 		(at 141 103.5 0)
 		(layer "F.SilkS")
 		(uuid "b6251374-1457-4f41-9a3b-8ec52472996b")
