@@ -72,28 +72,6 @@
 					)
 				)
 			)
-			(property "ki_keywords" "C cap capacitor generic MLCC"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_C_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Voltage" "50V"
 				(at 0 0 0)
 				(show_name no)
@@ -128,6 +106,28 @@
 				)
 			)
 			(property "MPN" "100nF 50V X7R 0603"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C cap capacitor generic MLCC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_C_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -837,28 +837,6 @@
 					)
 				)
 			)
-			(property "ki_keywords" "SML-LX1206SIC-TR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "LED_SML-LX1206SIC-TR_LUM"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "MPN" "SML-LX1206SIC-TR"
 				(at 0 0 0)
 				(show_name no)
@@ -882,6 +860,28 @@
 				)
 			)
 			(property "DigiKey" "67-1695-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "SML-LX1206SIC-TR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LED_SML-LX1206SIC-TR_LUM"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1609,28 +1609,6 @@
 					)
 				)
 			)
-			(property "ki_keywords" "N-Channel Logic Level Switching MOSFET"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "MPN" "BSS138"
 				(at 0 0 0)
 				(show_name no)
@@ -1665,6 +1643,28 @@
 				)
 			)
 			(property "Origin" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "N-Channel Logic Level Switching MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1965,28 +1965,6 @@
 					)
 				)
 			)
-			(property "ki_keywords" "R res resistor generic"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_C_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Tolerance" "1%"
 				(at 0 0 0)
 				(show_name no)
@@ -2010,6 +1988,28 @@
 				)
 			)
 			(property "MPN" "10k 0603 1% 100mW"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor generic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_C_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2096,11 +2096,47 @@
 		)
 		(uuid "35420521-ab25-41f0-bd03-78227870648b")
 	)
+	(text "C70-C72: 100n je RGB-LED (nahe VDD/VSS platzieren), C73: 10u Bulk"
+		(exclude_from_sim no)
+		(at 96.52 167.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ccd026e7-701d-4481-9238-190a793dd305")
+	)
+	(text "Q73 invertiert! Firmware muss das WS2812-Signal invertiert ausgeben. R79 = 1k fuer steile Flanken"
+		(exclude_from_sim no)
+		(at 63.5 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f3da622e-cffa-4ee2-9e3a-bb22e4f6da0f")
+	)
 	(junction
 		(at 87.63 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2d5996f8-773e-4e40-84d8-627a95bec231")
+	)
+	(no_connect
+		(at 233.68 128.27)
+		(uuid "b7d1c951-abd7-4c6d-98b7-d087e77c83fb")
+	)
+	(wire
+		(pts
+			(xy 205.74 135.89) (xy 205.74 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09981411-be1e-42e4-9584-dce4b701edbd")
 	)
 	(wire
 		(pts
@@ -2111,6 +2147,16 @@
 			(type default)
 		)
 		(uuid "0ba1dd8c-e410-4b17-a9b9-b6ef07007d69")
+	)
+	(wire
+		(pts
+			(xy 114.3 135.89) (xy 114.3 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0dbd79e0-c7fd-4ebe-8999-139cca37fe4b")
 	)
 	(wire
 		(pts
@@ -2231,6 +2277,16 @@
 			(type default)
 		)
 		(uuid "94063ddb-8af1-408f-8143-d5359a12f622")
+	)
+	(wire
+		(pts
+			(xy 158.75 135.89) (xy 158.75 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aafc8e26-232a-48d4-b72c-a647995cf225")
 	)
 	(wire
 		(pts
@@ -2433,6 +2489,17 @@
 			(justify right)
 		)
 		(uuid "bae80ae1-bd46-41b8-9e41-6055e276780c")
+	)
+	(hierarchical_label "VDD_5V"
+		(shape input)
+		(at 99.06 148.59 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cb6766e8-17a3-4c54-b4ce-22096529632d")
 	)
 	(hierarchical_label "VDD_5V"
 		(shape input)
@@ -2745,7 +2812,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "620R"
+		(property "Value" "1k"
 			(at 96.52 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2799,6 +2866,83 @@
 			(project "FLW_EkGk_Handlöten_PCB1"
 				(path "/db211800-561f-4a5f-a2c7-7ea3433d307f/5ad671c8-fb5f-4673-842f-e2f81bf862ac"
 					(reference "R61")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Niks_PWR:GND")
+		(at 99.06 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1429d058-c541-46b8-8a9c-1034b024b316")
+		(property "Reference" "#PWR091"
+			(at 99.06 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 99.06 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 99.06 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name GND, ground"
+			(at 99.06 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2673f585-9f72-4ae2-980f-8e6bdb58b00a")
+		)
+		(instances
+			(project "FLW_EkGk_Handlöten_PCB1"
+				(path "/db211800-561f-4a5f-a2c7-7ea3433d307f/5ad671c8-fb5f-4673-842f-e2f81bf862ac"
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -3317,6 +3461,83 @@
 			(project "FLW_EkGk_Handlöten_PCB1"
 				(path "/db211800-561f-4a5f-a2c7-7ea3433d307f/5ad671c8-fb5f-4673-842f-e2f81bf862ac"
 					(reference "LED62")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Niks_PWR:GND")
+		(at 158.75 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3d6856f1-b47c-4b18-860d-8bc3b58e1292")
+		(property "Reference" "#PWR089"
+			(at 158.75 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 158.75 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 158.75 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name GND, ground"
+			(at 158.75 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b816074f-18d8-45f1-af2d-6b5f67172637")
+		)
+		(instances
+			(project "FLW_EkGk_Handlöten_PCB1"
+				(path "/db211800-561f-4a5f-a2c7-7ea3433d307f/5ad671c8-fb5f-4673-842f-e2f81bf862ac"
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -4301,7 +4522,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "620R"
+		(property "Value" "1k"
 			(at 236.22 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4355,6 +4576,83 @@
 			(project "FLW_EkGk_Handlöten_PCB1"
 				(path "/db211800-561f-4a5f-a2c7-7ea3433d307f/5ad671c8-fb5f-4673-842f-e2f81bf862ac"
 					(reference "R65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Niks_PWR:GND")
+		(at 205.74 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8ba93f11-ae73-42b2-b09d-e4999d2af3a6")
+		(property "Reference" "#PWR090"
+			(at 205.74 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 205.74 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name GND, ground"
+			(at 205.74 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bc52d486-11fc-4bfc-8046-936aae19db08")
+		)
+		(instances
+			(project "FLW_EkGk_Handlöten_PCB1"
+				(path "/db211800-561f-4a5f-a2c7-7ea3433d307f/5ad671c8-fb5f-4673-842f-e2f81bf862ac"
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -5036,7 +5334,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "620R"
+		(property "Value" "1k"
 			(at 166.37 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5090,6 +5388,164 @@
 			(project "FLW_EkGk_Handlöten_PCB1"
 				(path "/db211800-561f-4a5f-a2c7-7ea3433d307f/5ad671c8-fb5f-4673-842f-e2f81bf862ac"
 					(reference "R63")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Niks_PWR:GND")
+		(at 114.3 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bd8819d3-b54b-4441-9dcd-bef65ea4a932")
+		(property "Reference" "#PWR088"
+			(at 114.3 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 114.3 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name GND, ground"
+			(at 114.3 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "95d9bb7d-847f-4d8a-9b00-00394798abd0")
+		)
+		(instances
+			(project "FLW_EkGk_Handlöten_PCB1"
+				(path "/db211800-561f-4a5f-a2c7-7ea3433d307f/5ad671c8-fb5f-4673-842f-e2f81bf862ac"
+					(reference "#PWR088")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Niks_C:C")
+		(at 158.75 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bdda1392-ffd2-40c4-9f05-efc9c7505921")
+		(property "Reference" "C71"
+			(at 162.56 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 162.56 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
+			(at 158.75 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Abblock-C RGB-LED"
+			(at 158.75 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5c240185-1c27-4154-95b0-72fb3fa39433")
+		)
+		(pin "2"
+			(uuid "19d0642a-1356-4d76-8c30-e1d0aa1fdd70")
+		)
+		(instances
+			(project "FLW_EkGk_Handlöten_PCB1"
+				(path "/db211800-561f-4a5f-a2c7-7ea3433d307f/5ad671c8-fb5f-4673-842f-e2f81bf862ac"
+					(reference "C71")
 					(unit 1)
 				)
 			)
@@ -5234,7 +5690,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "620R"
+		(property "Value" "1k"
 			(at 130.81 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5372,6 +5828,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Niks_C:C")
+		(at 114.3 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c9c9e7f1-95d7-4b58-8bb6-9eab2182cf96")
+		(property "Reference" "C70"
+			(at 118.11 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 118.11 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
+			(at 114.3 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Abblock-C RGB-LED"
+			(at 114.3 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d3c85648-537d-49ec-9085-a6beabe98004")
+		)
+		(pin "2"
+			(uuid "1105734b-a20f-41bc-8505-a08c39f50bac")
+		)
+		(instances
+			(project "FLW_EkGk_Handlöten_PCB1"
+				(path "/db211800-561f-4a5f-a2c7-7ea3433d307f/5ad671c8-fb5f-4673-842f-e2f81bf862ac"
+					(reference "C70")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Niks_R:R")
 		(at 198.12 39.37 0)
 		(unit 1)
@@ -5393,7 +5930,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "620R"
+		(property "Value" "1k"
 			(at 201.93 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5447,6 +5984,87 @@
 			(project "FLW_EkGk_Handlöten_PCB1"
 				(path "/db211800-561f-4a5f-a2c7-7ea3433d307f/5ad671c8-fb5f-4673-842f-e2f81bf862ac"
 					(reference "R64")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Niks_C:C")
+		(at 205.74 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cc83cb25-600d-404c-b49a-444434f5a894")
+		(property "Reference" "C72"
+			(at 209.55 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 209.55 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
+			(at 205.74 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Abblock-C RGB-LED"
+			(at 205.74 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "16937a3e-b3b8-4a73-93c3-ceb4ac028649")
+		)
+		(pin "2"
+			(uuid "52b1e5e0-d44c-4a5c-b3a7-84d29ef44a4d")
+		)
+		(instances
+			(project "FLW_EkGk_Handlöten_PCB1"
+				(path "/db211800-561f-4a5f-a2c7-7ea3433d307f/5ad671c8-fb5f-4673-842f-e2f81bf862ac"
+					(reference "C72")
 					(unit 1)
 				)
 			)
@@ -5669,7 +6287,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "620R"
+		(property "Value" "1k"
 			(at 60.96 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6038,510 +6656,6 @@
 	)
 	(symbol
 		(lib_id "Niks_C:C")
-		(at 114.3 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c9c9e7f1-95d7-4b58-8bb6-9eab2182cf96")
-		(property "Reference" "C70"
-			(at 118.11 151.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 118.11 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
-			(at 114.3 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Abblock-C RGB-LED"
-			(at 114.3 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d3c85648-537d-49ec-9085-a6beabe98004")
-		)
-		(pin "2"
-			(uuid "1105734b-a20f-41bc-8505-a08c39f50bac")
-		)
-		(instances
-			(project "FLW_EkGk_Handlöten_PCB1"
-				(path "/db211800-561f-4a5f-a2c7-7ea3433d307f/5ad671c8-fb5f-4673-842f-e2f81bf862ac"
-					(reference "C70")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 114.3 135.89) (xy 114.3 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0dbd79e0-c7fd-4ebe-8999-139cca37fe4b")
-	)
-	(symbol
-		(lib_id "Niks_PWR:GND")
-		(at 114.3 156.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bd8819d3-b54b-4441-9dcd-bef65ea4a932")
-		(property "Reference" "#PWR088"
-			(at 114.3 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 114.3 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 114.3 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name GND, ground"
-			(at 114.3 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "95d9bb7d-847f-4d8a-9b00-00394798abd0")
-		)
-		(instances
-			(project "FLW_EkGk_Handlöten_PCB1"
-				(path "/db211800-561f-4a5f-a2c7-7ea3433d307f/5ad671c8-fb5f-4673-842f-e2f81bf862ac"
-					(reference "#PWR088")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Niks_C:C")
-		(at 158.75 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bdda1392-ffd2-40c4-9f05-efc9c7505921")
-		(property "Reference" "C71"
-			(at 162.56 151.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 162.56 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
-			(at 158.75 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 158.75 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Abblock-C RGB-LED"
-			(at 158.75 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5c240185-1c27-4154-95b0-72fb3fa39433")
-		)
-		(pin "2"
-			(uuid "19d0642a-1356-4d76-8c30-e1d0aa1fdd70")
-		)
-		(instances
-			(project "FLW_EkGk_Handlöten_PCB1"
-				(path "/db211800-561f-4a5f-a2c7-7ea3433d307f/5ad671c8-fb5f-4673-842f-e2f81bf862ac"
-					(reference "C71")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 158.75 135.89) (xy 158.75 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aafc8e26-232a-48d4-b72c-a647995cf225")
-	)
-	(symbol
-		(lib_id "Niks_PWR:GND")
-		(at 158.75 156.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3d6856f1-b47c-4b18-860d-8bc3b58e1292")
-		(property "Reference" "#PWR089"
-			(at 158.75 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 158.75 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 158.75 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 158.75 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name GND, ground"
-			(at 158.75 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b816074f-18d8-45f1-af2d-6b5f67172637")
-		)
-		(instances
-			(project "FLW_EkGk_Handlöten_PCB1"
-				(path "/db211800-561f-4a5f-a2c7-7ea3433d307f/5ad671c8-fb5f-4673-842f-e2f81bf862ac"
-					(reference "#PWR089")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Niks_C:C")
-		(at 205.74 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cc83cb25-600d-404c-b49a-444434f5a894")
-		(property "Reference" "C72"
-			(at 209.55 151.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 209.55 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Niks_General:R_C_1206_3216Metric"
-			(at 205.74 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 205.74 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Abblock-C RGB-LED"
-			(at 205.74 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "16937a3e-b3b8-4a73-93c3-ceb4ac028649")
-		)
-		(pin "2"
-			(uuid "52b1e5e0-d44c-4a5c-b3a7-84d29ef44a4d")
-		)
-		(instances
-			(project "FLW_EkGk_Handlöten_PCB1"
-				(path "/db211800-561f-4a5f-a2c7-7ea3433d307f/5ad671c8-fb5f-4673-842f-e2f81bf862ac"
-					(reference "C72")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 205.74 135.89) (xy 205.74 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09981411-be1e-42e4-9584-dce4b701edbd")
-	)
-	(symbol
-		(lib_id "Niks_PWR:GND")
-		(at 205.74 156.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8ba93f11-ae73-42b2-b09d-e4999d2af3a6")
-		(property "Reference" "#PWR090"
-			(at 205.74 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 205.74 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 205.74 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 205.74 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name GND, ground"
-			(at 205.74 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bc52d486-11fc-4bfc-8046-936aae19db08")
-		)
-		(instances
-			(project "FLW_EkGk_Handlöten_PCB1"
-				(path "/db211800-561f-4a5f-a2c7-7ea3433d307f/5ad671c8-fb5f-4673-842f-e2f81bf862ac"
-					(reference "#PWR090")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Niks_C:C")
 		(at 99.06 152.4 0)
 		(unit 1)
 		(body_style 1)
@@ -6620,119 +6734,5 @@
 				)
 			)
 		)
-	)
-	(hierarchical_label "VDD_5V"
-		(shape input)
-		(at 99.06 148.59 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "cb6766e8-17a3-4c54-b4ce-22096529632d")
-	)
-	(symbol
-		(lib_id "Niks_PWR:GND")
-		(at 99.06 156.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1429d058-c541-46b8-8a9c-1034b024b316")
-		(property "Reference" "#PWR091"
-			(at 99.06 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 99.06 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 99.06 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 99.06 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name GND, ground"
-			(at 99.06 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2673f585-9f72-4ae2-980f-8e6bdb58b00a")
-		)
-		(instances
-			(project "FLW_EkGk_Handlöten_PCB1"
-				(path "/db211800-561f-4a5f-a2c7-7ea3433d307f/5ad671c8-fb5f-4673-842f-e2f81bf862ac"
-					(reference "#PWR091")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(no_connect
-		(at 233.68 128.27)
-		(uuid "b7d1c951-abd7-4c6d-98b7-d087e77c83fb")
-	)
-	(text "C70-C72: 100n je RGB-LED (nahe VDD/VSS platzieren), C73: 10u Bulk"
-		(exclude_from_sim no)
-		(at 96.52 167.64 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ccd026e7-701d-4481-9238-190a793dd305")
-	)
-	(text "Q73 invertiert! Firmware muss das WS2812-Signal invertiert ausgeben. R79 = 1k fuer steile Flanken"
-		(exclude_from_sim no)
-		(at 63.5 113.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f3da622e-cffa-4ee2-9e3a-bb22e4f6da0f")
 	)
 )
